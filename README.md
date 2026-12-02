@@ -1,10 +1,4 @@
-dutch cs student with an interest in ml
+dutch cs student with an interest in speech tech and ml
 
-projects & blog @ [nielsjaspers.com](https://nielsjaspers.com).
+check out my site @ [nielsjaspers.com](https://nielsjaspers.com).
 
----
-
-reach out:
-* twitter/x: [@_nielsjaspers](https://x.com/_nielsjaspers)
-* linkedin: [in/nielsjasperss](https://www.linkedin.com/in/nielsjasperss/)
-* email: `contact <at> nielsjaspers.com`
